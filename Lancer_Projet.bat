@@ -156,10 +156,9 @@ goto OPTIONS_MENU
 :AUTO_RUN
 echo [*] Demarrage de core_engine.py...
 "%PY_BIN%" "%~dp0core_engine.py"
-if errorlevel 1 (
-    echo.
-    echo [!] Le programme s'est arrete avec une erreur (Code: %errorlevel%).
-    pause
-    exit /b %errorlevel%
-)
-exit /b 0
+set "EXIT_CODE=%errorlevel%"
+if "%EXIT_CODE%"=="0" exit /b 0
+echo.
+echo [!] Le programme s'est arrete avec une erreur (Code: %EXIT_CODE%).
+pause
+exit /b %EXIT_CODE%

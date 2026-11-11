@@ -1,0 +1,11 @@
+E:\Reste\PROJET_PERSO\01_APPLICATIONS_DESKTOP\SpyKlavier>Lancer_Projet.bat
+========================================================
+  SpyKlavier
+========================================================
+
+[*] Environnement virtuel [venv] detecte.
+[*] Lancement automatique direct en cours...
+
+Appuyez sur [O] pour les Options (lancement dans 2s)... D
+[*] Demarrage de core_engine.py...
+. était inattendu.
